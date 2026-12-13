@@ -38,7 +38,7 @@ and click on `Fork` in the upper right corner. This will create a fork in your G
 repository that is under your control. Now clone the repository locally so you can start working on it:
 
 ```
-git clone https://github.com/[your github username]/Project-Build-an-ML-Pipeline-Starter.git
+git clone https://github.com/gtayl59/Project-Build-an-ML-Pipeline-Starter.git
 ```
 
 and go into the repository:
@@ -175,6 +175,9 @@ If you see the any error while running the command:
 
 Please, make sure all steps are using **the same** python version and that you have **conda installed**. Additionally, *mlflow* and *wandb* packages are crucial and should have the same version.
 
+## Link to the W&B Project:
+
+https://forge.coreweave.com/wandb/gtayl59-western-governors-university/nyc_airbnb/
 
 ## License
 
